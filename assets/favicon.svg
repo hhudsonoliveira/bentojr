@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Favicon G-CEC -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="G-CEC">
+  <rect width="64" height="64" rx="14" fill="#0B4F93"/>
+  <path d="M34 14a18 18 0 1 0 16 10h-11" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="47" cy="17" r="4.2" fill="#F5A623"/>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo institucional G-CEC (wordmark + marca abstrata) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="G-CEC Consultoria">
+  <!-- Marca: anel aberto em "G" com ponto de acento -->
+  <g>
+    <path d="M28 8a20 20 0 1 0 18 11h-12" fill="none" stroke="#0B4F93" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="41" cy="12" r="4.5" fill="#F5A623"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="62" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#073763" letter-spacing="0.5">G-CEC</text>
+  <text x="62" y="45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#5A6B7B" letter-spacing="2.4">CONSULTORIA</text>
+</svg>
